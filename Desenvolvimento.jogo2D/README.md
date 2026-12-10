@@ -1,4 +1,4 @@
-# Desenvolvimento.2D
+# DesenvolvimentoGamer2D
 
 Jogo de plataforma 2D feito em Unity (C#) para a disciplina de Game Development.
 Sao 3 fases com dificuldade crescente, personagem animado, moedas, inimigos,
